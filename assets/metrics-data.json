@@ -1,6 +1,6 @@
 {
   "login": "doanvinhlong18",
-  "fetched_at": "2026-11-23T10:56:23Z",
+  "fetched_at": "2026-11-30T11:56:04Z",
   "sources": [
     "https://api.github.com/users/doanvinhlong18/repos",
     "https://github.com/users/doanvinhlong18/contributions"
@@ -174,44 +174,9 @@
   ],
   "calendar": {
     "source": "https://github.com/users/doanvinhlong18/contributions",
-    "from": "2026-05-31",
-    "through": "2026-11-23",
+    "from": "2026-06-07",
+    "through": "2026-11-30",
     "days": [
-      {
-        "date": "2026-05-31",
-        "level": 1,
-        "count": 1
-      },
-      {
-        "date": "2026-06-01",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2026-06-02",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2026-06-03",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2026-06-04",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2026-06-05",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2026-06-06",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-06-07",
         "level": 0,
@@ -1059,6 +1024,41 @@
       },
       {
         "date": "2026-11-23",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-24",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-25",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-26",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-27",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-28",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-29",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-11-30",
         "level": 0,
         "count": 0
       }
