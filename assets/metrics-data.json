@@ -1,11 +1,23 @@
 {
   "login": "doanvinhlong18",
-  "fetched_at": "2026-12-14T17:43:49Z",
+  "fetched_at": "2026-12-21T09:15:54Z",
   "sources": [
     "https://api.github.com/users/doanvinhlong18/repos",
     "https://github.com/users/doanvinhlong18/contributions"
   ],
   "repositories": [
+    {
+      "name": "AutoLabeling",
+      "url": "https://github.com/doanvinhlong18/AutoLabeling",
+      "fork": false,
+      "languages": {
+        "Python": 971582,
+        "JavaScript": 86766,
+        "CSS": 54820,
+        "HTML": 48393,
+        "PowerShell": 4241
+      }
+    },
     {
       "name": "BE-HQTCSDL",
       "url": "https://github.com/doanvinhlong18/BE-HQTCSDL",
@@ -112,6 +124,29 @@
       }
     },
     {
+      "name": "MatchingEngine",
+      "url": "https://github.com/doanvinhlong18/MatchingEngine",
+      "fork": false,
+      "languages": {
+        "Java": 877361,
+        "Python": 281592,
+        "PowerShell": 62894,
+        "TSQL": 13941,
+        "Shell": 5550,
+        "Dockerfile": 1212
+      }
+    },
+    {
+      "name": "MaterialGoodsMatchingInference",
+      "url": "https://github.com/doanvinhlong18/MaterialGoodsMatchingInference",
+      "fork": false,
+      "languages": {
+        "Python": 25486,
+        "PowerShell": 3765,
+        "Dockerfile": 512
+      }
+    },
+    {
       "name": "QuanLyNhaTroBE",
       "url": "https://github.com/doanvinhlong18/QuanLyNhaTroBE",
       "fork": false,
@@ -174,44 +209,9 @@
   ],
   "calendar": {
     "source": "https://github.com/users/doanvinhlong18/contributions",
-    "from": "2026-06-21",
-    "through": "2026-12-14",
+    "from": "2026-06-28",
+    "through": "2026-12-21",
     "days": [
-      {
-        "date": "2026-06-21",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2026-06-22",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2026-06-23",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2026-06-24",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2026-06-25",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2026-06-26",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2026-06-27",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2026-06-28",
         "level": 0,
@@ -464,8 +464,8 @@
       },
       {
         "date": "2026-08-17",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-08-18",
@@ -474,13 +474,13 @@
       },
       {
         "date": "2026-08-19",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-08-20",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-08-21",
@@ -489,8 +489,8 @@
       },
       {
         "date": "2026-08-22",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-08-23",
@@ -504,8 +504,8 @@
       },
       {
         "date": "2026-08-25",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-08-26",
@@ -669,8 +669,8 @@
       },
       {
         "date": "2026-09-27",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-09-28",
@@ -789,8 +789,8 @@
       },
       {
         "date": "2026-10-21",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-10-22",
@@ -814,8 +814,8 @@
       },
       {
         "date": "2026-10-26",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-10-27",
@@ -844,13 +844,13 @@
       },
       {
         "date": "2026-11-01",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 2
       },
       {
         "date": "2026-11-02",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 2
       },
       {
         "date": "2026-11-03",
@@ -919,8 +919,8 @@
       },
       {
         "date": "2026-11-16",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 2
       },
       {
         "date": "2026-11-17",
@@ -974,13 +974,13 @@
       },
       {
         "date": "2026-11-27",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-11-28",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-11-29",
@@ -994,8 +994,8 @@
       },
       {
         "date": "2026-12-01",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 1
       },
       {
         "date": "2026-12-02",
@@ -1061,6 +1061,41 @@
         "date": "2026-12-14",
         "level": 0,
         "count": 0
+      },
+      {
+        "date": "2026-12-15",
+        "level": 1,
+        "count": 1
+      },
+      {
+        "date": "2026-12-16",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-17",
+        "level": 1,
+        "count": 2
+      },
+      {
+        "date": "2026-12-18",
+        "level": 3,
+        "count": 6
+      },
+      {
+        "date": "2026-12-19",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-20",
+        "level": 0,
+        "count": 0
+      },
+      {
+        "date": "2026-12-21",
+        "level": 1,
+        "count": 1
       }
     ]
   }
